@@ -1,3 +1,8 @@
 {"tip_id":2362,"content_hash":"sha256:46d2bc6910c5061bf8d4dde804a38742fd57c6705e50147fedb23686bf5d0497","result":"won","pnl_units":"1.500","score":"2-0","settled_at":"2026-12-19T00:00:34.866449Z"}
 {"tip_id":2354,"content_hash":"sha256:abe859a56724c46446eea497e2deac9f180a021cf2efd876e50cd2c61a28d9eb","result":"lost","pnl_units":"-1.000","score":"1-5","settled_at":"2026-12-19T00:00:34.871091Z"}
 {"tip_id":2365,"content_hash":"sha256:4612bedcc395d0e67dbd70aa43b1cdfb2ef5401d5d495a0c409b6942cf1cd42e","result":"lost","pnl_units":"-1.000","score":"4-1","settled_at":"2026-12-19T16:01:32.434336Z"}
+{"tip_id":2370,"content_hash":"sha256:c8169da6f7789108cad47729d225b152267447f3a0004b91e015f7bde7d917cc","result":"lost","pnl_units":"-1.000","score":"2-2","settled_at":"2026-12-19T20:00:41.524266Z"}
+{"tip_id":2350,"content_hash":"sha256:b7dfdde1afcca7bd663997a30b7386d422616608aef613eb8abbe26a162bf264","result":"won","pnl_units":"1.300","score":"2-0","settled_at":"2026-12-19T20:00:41.529372Z"}
+{"tip_id":2298,"content_hash":"sha256:fb70add08ba995d53d24601e59c79b05c76db984dbf9d949220176b27f8d2455","result":"won","pnl_units":"1.000","score":"1-1","settled_at":"2026-12-19T20:00:41.532734Z"}
+{"tip_id":2297,"content_hash":"sha256:9ae38b4e991f6824e12b2e0e84d33eea686225f3baa9dc3071326e7ac750991b","result":"won","pnl_units":"0.910","score":"0-2","settled_at":"2026-12-19T20:00:41.536266Z"}
+{"tip_id":2295,"content_hash":"sha256:aa83123ce98455e5daffc9dcc83a69f58755af158c84c90b9a82470eea1d864b","result":"lost","pnl_units":"-1.000","score":"4-1","settled_at":"2026-12-19T20:00:41.539512Z"}
