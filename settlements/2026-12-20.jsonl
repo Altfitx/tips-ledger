@@ -1,0 +1,2 @@
+{"tip_id":2375,"content_hash":"sha256:bdc0c8176640a3ec66e22999e6046a7de1333ea2d091f85cf1416f1715321213","result":"won","pnl_units":"1.750","score":"3-0","settled_at":"2026-12-20T00:00:32.231818Z"}
+{"tip_id":2371,"content_hash":"sha256:97a4a096ced66c9a5f601d031ad7dd8f2e8e18f1954d7306388374fe0b4a93e3","result":"lost","pnl_units":"-1.000","score":"0-3","settled_at":"2026-12-20T00:00:32.236264Z"}
